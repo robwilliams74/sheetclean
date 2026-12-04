@@ -1,0 +1,11 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+# never commit data or outputs built from it
+data/
+out/
+*.tif
+*.zarr/
+*.npy
+*.npz
