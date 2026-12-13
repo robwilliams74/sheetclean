@@ -64,7 +64,7 @@ Built entirely on data, models and tools published by the Vesuvius Challenge and
 
 ## Author's note
 
-[ROB: your own words go here before the repository is made public.]
+I'm not a scroll scientist. I run a small AI consultancy, and I got hooked on the Vesuvius Challenge because it's the best puzzle on the internet. I built this with a team of AI assistants, steering the ideas and checking the results. It does one small job: spot where a traced surface has slipped onto the wrong sheet, and keep the clean parts. I hope it saves someone a few hours.
 
 ## Licence
 
